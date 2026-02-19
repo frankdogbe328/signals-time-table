@@ -1,0 +1,10 @@
+{
+  "name": "school-timetable",
+  "version": "1.0.0",
+  "description": "Advanced School Timetable System",
+  "main": "index.html",
+  "scripts": {
+    "start": "index.html"
+  },
+  "license": "MIT"
+}
